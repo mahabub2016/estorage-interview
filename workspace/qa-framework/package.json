@@ -1,0 +1,13 @@
+{
+  "name": "solarview-qa-framework",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "mqtt": "^5.14.1"
+  }
+}

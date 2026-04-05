@@ -1,0 +1,31 @@
+{
+  "name": "solarview-ems",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SolarView EMS — Take-home assessment application for Sr. QA Engineer candidates",
+  "type": "module",
+  "scripts": {
+    "start": "concurrently -n server,commands,client -c blue,magenta,green \"node server/index.js\" \"node server/command-service.js\" \"vite\"",
+    "start:server": "node server/index.js",
+    "start:commands": "node server/command-service.js",
+    "start:client": "vite"
+  },
+  "dependencies": {
+    "aedes": "^0.51.3",
+    "concurrently": "^9.1.2",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mqtt": "^5.10.4",
+    "websocket-stream": "^5.5.2"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.1.5",
+    "vite": "^6.0.11"
+  }
+}
